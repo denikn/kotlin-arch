@@ -1,0 +1,55 @@
+package com.kampus.ecommerce.ui.cart
+
+import android.view.LayoutInflater
+import android.view.ViewGroup
+import androidx.recyclerview.widget.DiffUtil
+import androidx.recyclerview.widget.ListAdapter
+import androidx.recyclerview.widget.RecyclerView
+import com.bumptech.glide.Glide
+import com.kampus.ecommerce.data.local.CartEntity
+import com.kampus.ecommerce.databinding.ItemCartBinding
+
+class CartAdapter(
+    private val onRemoveClick: (CartEntity) -> Unit
+) : ListAdapter<CartEntity, CartAdapter.CartViewHolder>(DIFF_CALLBACK) {
+
+    inner class CartViewHolder(
+        private val binding: ItemCartBinding
+    ) : RecyclerView.ViewHolder(binding.root) {
+
+        fun bind(item: CartEntity) {
+            binding.tvCartTitle.text = item.title
+            binding.tvCartPrice.text = "$${"%.2f".format(item.price)}"
+            binding.tvCartQuantity.text = "Qty: ${item.quantity}"
+
+            Glide.with(binding.ivCartThumbnail.context)
+                .load(item.thumbnail)
+                .placeholder(android.R.drawable.ic_menu_gallery)
+                .error(android.R.drawable.ic_menu_gallery)
+                .into(binding.ivCartThumbnail)
+
+            binding.btnRemove.setOnClickListener { onRemoveClick(item) }
+        }
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): CartViewHolder {
+        val binding = ItemCartBinding.inflate(
+            LayoutInflater.from(parent.context), parent, false
+        )
+        return CartViewHolder(binding)
+    }
+
+    override fun onBindViewHolder(holder: CartViewHolder, position: Int) {
+        holder.bind(getItem(position))
+    }
+
+    companion object {
+        private val DIFF_CALLBACK = object : DiffUtil.ItemCallback<CartEntity>() {
+            override fun areItemsTheSame(oldItem: CartEntity, newItem: CartEntity) =
+                oldItem.productId == newItem.productId
+
+            override fun areContentsTheSame(oldItem: CartEntity, newItem: CartEntity) =
+                oldItem == newItem
+        }
+    }
+}

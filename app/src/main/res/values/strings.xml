@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">E-Commerce App</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_add_to_cart">Add to Cart</string>
+    <string name="btn_view_cart">View Cart</string>
+    <string name="label_price">Price: $%1$.2f</string>
+    <string name="label_quantity">Qty: %1$d</string>
+    <string name="label_total_items">%1$d items in cart</string>
+    <string name="error_no_internet">Tidak ada koneksi internet. Periksa koneksi Anda.</string>
+    <string name="error_login_failed">Login gagal. Periksa username dan password Anda.</string>
+    <string name="success_added_to_cart">Produk berhasil ditambahkan ke keranjang!</string>
+    <string name="empty_cart">Keranjang belanja kosong</string>
+    <string name="title_product_list">Daftar Produk</string>
+    <string name="title_product_detail">Detail Produk</string>
+    <string name="title_cart">Keranjang Belanja</string>
+</resources>

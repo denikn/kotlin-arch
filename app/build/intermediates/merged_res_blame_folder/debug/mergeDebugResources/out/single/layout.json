@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-mergeDebugResources-42:/layout/item_cart.xml",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/item_cart.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-mergeDebugResources-42:/layout/activity_detail.xml",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.kampus.ecommerce.app-mergeDebugResources-42:/layout/activity_cart.xml",
+        "source": "com.kampus.ecommerce.app-main-45:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-mergeDebugResources-42:/layout/activity_product_list.xml",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/activity_product_list.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-mergeDebugResources-42:/layout/activity_login.xml",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-mergeDebugResources-42:/layout/activity_cart.xml",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-mergeDebugResources-42:/layout/item_product.xml",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/item_product.xml"
+    }
+]

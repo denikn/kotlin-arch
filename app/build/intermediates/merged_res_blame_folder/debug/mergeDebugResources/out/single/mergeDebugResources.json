@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/layout_item_cart.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/item_cart.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/layout_item_product.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/item_product.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/layout_activity_product_list.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/activity_product_list.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/layout_activity_login.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/layout_activity_detail.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.kampus.ecommerce.app-debug-43:/layout_activity_cart.xml.flat",
+        "source": "com.kampus.ecommerce.app-main-45:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-debug-43:/layout_activity_cart.xml.flat",
+        "source": "/Users/tokopedia-deni/.gradle/daemon/8.9/com.kampus.ecommerce.app-main-45:/layout/activity_cart.xml"
+    }
+]

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="gray">#FF9E9E9E</color>
+    <color name="gray_light">#FFF5F5F5</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">E-Commerce App</string>
+    <string name="btn_add_to_cart">Add to Cart</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_view_cart">View Cart</string>
+    <string name="empty_cart">Keranjang belanja kosong</string>
+    <string name="error_login_failed">Login gagal. Periksa username dan password Anda.</string>
+    <string name="error_no_internet">Tidak ada koneksi internet. Periksa koneksi Anda.</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_username">Username</string>
+    <string name="label_price">Price: $%1$.2f</string>
+    <string name="label_quantity">Qty: %1$d</string>
+    <string name="label_total_items">%1$d items in cart</string>
+    <string name="success_added_to_cart">Produk berhasil ditambahkan ke keranjang!</string>
+    <string name="title_cart">Keranjang Belanja</string>
+    <string name="title_product_detail">Detail Produk</string>
+    <string name="title_product_list">Daftar Produk</string>
+    <style name="Theme.ECommerceApp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+    <style name="Theme.ECommerceApp.NoActionBar" parent="Theme.ECommerceApp">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
